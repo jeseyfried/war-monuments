@@ -53,7 +53,7 @@ A photo of the memorial|
 %}
 
 {% include images/carousel.html
-  id="carousel-composites"
+  id="carousel-middelheim"
   width="80%"
   class="center"
   images=images
