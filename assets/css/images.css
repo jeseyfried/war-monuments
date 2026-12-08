@@ -138,6 +138,11 @@ Uses Splide.js — see _includes/images/carousel.html
   overflow: hidden;
 }
 
+/* Middelheim carousel: show whole portrait images instead of cropping */
+#carousel-middelheim .xanthan-carousel-slide img {
+  object-fit: contain;
+}          
+          
 /* Figure fills the full slide height */
 .xanthan-carousel-slide {
   /* Display */
