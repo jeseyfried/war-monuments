@@ -54,7 +54,7 @@ A photo of the memorial|
 
 {% include images/carousel.html
   id="carousel-middelheim"
-  width="80%"
+  width="40%"
   class="center"
   images=images
   captions=captions
@@ -67,7 +67,7 @@ This website demonstrates how generative AI can bring new insights into the stud
 
 [^msw]:George L. Mosse, *Fallen Soldiers: Reshaping the Memory of the World Wars* (Oxford University Press, 1990);Daniel J. Sherman, “Monuments, Mourning and Masculinity in France after World War I,” *Gender & History* 8, no. 1 (1996): 82–107; Jay Winter, *Sites of Memory, Sites of Mourning: The Great War in European Cultural History* (Cambridge University Press, 1995).
 
-I used generative AI, specifically Claude, to analyze images of these monuments and produce a composite image of WWI memorials in Germany and England. The prompts I gave to Claude Fable 5.1 appear at the top of the [Germany](/war-monuments/german) and [England](war-monuments/english) sections of this website. For each of these two countries, I asked Claude to provide a composite 3D model of the gendered aspects of the thousands of WWI memorials. Exactly how many images Claude consulted to form the composite image is not verifiable due to restrictions Anthropic places on visibility of the model's operation (known as the 'black box' problem). However, I required justification from Claude, based on actual monuments, for the choices it made for each element/motif for both the [German composite model](https://jeseyfried.github.io/war-monuments/german#recurring-motifs-in-1920s-german-memorials) and the [English composite model](https://jeseyfried.github.io/war-monuments/english#feature-by-feature).
+I used generative AI, specifically Claude, to analyze images of these monuments and produce a composite image of WWI memorials in Germany and England. The prompts I gave to Claude Fable 5.1 appear at the top of the [Germany](/war-monuments/german) and [England](/war-monuments/english) sections of this website. For each of these two countries, I asked Claude to provide a composite 3D model of the gendered aspects of the thousands of WWI memorials. Exactly how many images Claude consulted to form the composite image is not verifiable due to restrictions Anthropic places on visibility of the model's operation (known as the 'black box' problem). However, I required justification from Claude, based on actual monuments, for the choices it made for each element/motif for both the [German composite model](https://jeseyfried.github.io/war-monuments/german#recurring-motifs-in-1920s-german-memorials) and the [English composite model](https://jeseyfried.github.io/war-monuments/english#feature-by-feature).
 
 {% assign images =
 "/images/england-sentinel_memorial_preview.png,
@@ -96,16 +96,13 @@ In the aftermath of WWI, people in England and Germany built thousands of WWI me
 [^trigg]:Jonathan Trigg, “Memory and Memorial: A Study of Official and Military Commemoration of the Dead, and Family and Community Memory in Essex and East London,” *Journal of Conflict Archaeology* 3, no. 1 (2007): 295–315, at 297.
 
 {% include scrollybox/bg.html
-  height="90vh"
   image-path="/images/four-printed-models.png"
   above-box-space="40vh"
-  below-box-space="40vh"
+  below-box-space="60vh"
   box-content="
   By comparing them to a composite model, the radical characteristics of gender nonconforming WWI monuments become more visible and comprehensible. Generative AI played a role in this process too, as a webapp titled Meshy.ai transformed photos of the monuments into 3D printable files.
   "
 %}
-
-
 
 ### Port Sunlight WWI Memorial
 
